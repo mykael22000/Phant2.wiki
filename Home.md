@@ -7,7 +7,7 @@ The alerts need to follow the [Heffalump Protocol](https://github.com/mykael2200
 This project is seriously Alpha at the moment.
 
 Alert list view:  
-<a data-flickr-embed="true"  href="https://www.flickr.com/photos/153611151@N02/36964947260/in/dateposted-public/" title="Alert List - Sept. 9th"><img src="https://farm5.staticflickr.com/4442/36964947260_5f9a66c44a_o.jpg" width="700" height="500" alt="Alert List - Sept. 9th"></a><script async src="//embedr.flickr.com/assets/client-code.js" charset="utf-8"></script>
+<a data-flickr-embed="true"  href="https://www.flickr.com/photos/153611151@N02/36964947260/in/dateposted-public/" title="Alert List - Sept. 9th"><img src="https://farm5.staticflickr.com/4442/36964947260_5f9a66c44a_o.jpg" width="650" height="500" alt="Alert List - Sept. 9th"></a><script async src="//embedr.flickr.com/assets/client-code.js" charset="utf-8"></script>
 
 This is the primary operational view, showing current alerts.  It needs, among other things, some filters adding.  Selecting the D action takes you to the alert detail view...
 
